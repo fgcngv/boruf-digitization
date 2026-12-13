@@ -1,0 +1,271 @@
+
+{
+    "Navbar": {
+      "home": "Home",
+      "about": "About",
+      "products": "Products",
+      "contact": "Contact",
+      "requestDemo": "Request Demo"
+    },
+    "Hero": {
+      "badge": "The Complete School Management System",
+      "titleLine1": "Manage Your School",
+      "titleLine2": "Digitally and Effortlessly",
+      "description": "BORUF SMS empowers administrators, teachers, and parents with a unified platform for attendance, online exams, grading, and Telebirr/CBE payments.",
+      "ctaDemo": "Request a Demo",
+      "ctaFeatures": "Explore Features"
+    },
+    "SchoolPage": {
+      "title": "BORUF School Management System",
+      "subtitle": "Stop juggling paper files and spreadsheets. BORUF SMS is built specifically for Ethiopian schools to manage students, staff, academics, and finances in one secure, easy-to-use platform.",
+      "bookDemo": "Book a Free Demonstration",
+      "rolesTitle": "Dashboards for Everyone",
+      "rolesSubtitle": "Secure, role-based access ensures everyone sees exactly what they need.",
+      "roles": {
+        "admin": "Administrator",
+        "adminDesc": "Full control over students, staff, timetables, academic years, and system settings.",
+        "principal": "Principal",
+        "principalDesc": "Monitor school performance, review reports, and oversee daily operations.",
+        "teacher": "Teacher",
+        "teacherDesc": "Take attendance, record assessments, manage online exams, and generate report cards.",
+        "accountant": "Accountant",
+        "accountantDesc": "Manage invoices, track outstanding balances, print receipts, and monitor digital payments.",
+        "parent": "Parents & Students",
+        "parentDesc": "View grades, check attendance, download report cards, and request absences.",
+        "secretaryText": "Want to see the Secretary profile?",
+        "contactUs": "Contact Us"
+      },
+      "featuresTitle": "Powerful Features, Simple to Use",
+      "features": {
+        "f1": "Comprehensive Student & Teacher Profiles",
+        "f2": "Automated Grading and Report Cards",
+        "f3": "Online Examinations Module",
+        "f4": "Telebirr & CBE Online Payment Integration",
+        "f5": "SMS & Email Notifications to Parents",
+        "f6": "Timetable & Attendance Management",
+        "f7": "Multi-Branch School Support"
+      },
+      "ctaTitle": "Ready to modernize your school?",
+      "ctaSubtitle": "Join the schools building tomorrow on today's foundation. Get a personalized demo today.",
+      "chatTelegram": "Chat on Telegram"
+    },
+
+    "ContactPage": {
+      "title": "Contact BORUF DIGITIZATION",
+      "subtitle": "Let's discuss how technology can transform your organization.",
+      "contactInfo": "Contact Information"
+    },
+    "ContactForm": {
+      "name": "Your Name",
+      "email": "Email Address",
+      "organization": "Organization Name",
+      "message": "Tell us about your project",
+      "submit": "Send Message",
+      "sending": "Sending...",
+      "success": "Message sent successfully!",
+      "successDesc": "BORUF team will contact you soon.",
+      "error": "Message failed",
+      "errorDesc": "Please try again or check your internet connection."
+    },
+    "Navbar": {
+      "home": "Home",
+      "about": "About",
+      "products": "Products",
+      "careers": "Careers",
+      "contact": "Contact",
+      "requestDemo": "Request Demo"
+    },
+    "Footer": {
+      "description": "Digital transformation solutions for organizations through software products, AI, and emerging technologies.",
+      "company": "Company",
+      "aboutUs": "About Us",
+      "careers": "Careers",
+      "contact": "Contact",
+      "rights": "All rights reserved."
+    },
+    "Products": {
+      "title": "Our Digital Products",
+      "subtitle": "Ready-to-use software solutions designed to transform organizations.",
+      "learnMore": "Learn More",
+      "school": {
+        "title": "School Management System",
+        "description": "A complete digital platform that helps schools manage students, teachers, exams, attendance, fees, and communication.",
+        "features": [
+          "Student & Staff Management",
+          "Attendance & Timetable Tracking",
+          "Online Examinations",
+          "Fee Management & Invoicing"
+        ]
+      },
+      "hospital": {
+        "title": "Hospital Management System",
+        "description": "A healthcare management solution that helps hospitals organize patient records, appointments, billing, and medical operations.",
+        "features": [
+          "Patient registration",
+          "Appointment management",
+          "Doctor management",
+          "Laboratory"
+        ]
+      },
+      "ecommerce": {
+        "title": "E-Commerce Platform",
+        "description": "A scalable online commerce solution that enables businesses to sell products digitally.",
+        "features": [
+          "Product management",
+          "Online orders",
+          "Customer management",
+          "Business dashboard"
+        ]
+      }
+    },
+    "WhyBoruf": {
+      "title": "Why Choose BORUF DIGITIZATION?",
+      "subtitle": "We combine modern technology with local understanding to create digital solutions that create real impact.",
+      "local": {
+        "title": "Local Understanding",
+        "description": "We understand Ethiopian organizations and create solutions that fit local operational needs."
+      },
+      "affordable": {
+        "title": "Affordable Technology",
+        "description": "We provide powerful digital solutions designed to be accessible for organizations of different sizes."
+      },
+      "custom": {
+        "title": "Custom Solutions",
+        "description": "Our software can be adapted according to your organization's workflow and requirements."
+      },
+      "support": {
+        "title": "Continuous Support",
+        "description": "We help organizations successfully adopt technology through installation, training, and technical support."
+      }
+    },
+    "FounderStory": {
+      "badge": "Our Story",
+      "title": "Building Ethiopia's Digital Future",
+      "description": "BORUF DIGITIZATION was founded with a vision to help organizations transform through innovative software solutions, artificial intelligence, and emerging technologies.",
+      "role": "Founder | CEO | CTO",
+      "visionTitle": "Our Vision",
+      "visionDesc": "To become one of Africa's most trusted technology companies by creating innovative digital solutions that transform businesses, institutions, and communities."
+    },
+    "Industries": {
+      "title": "Industries We Serve",
+      "subtitle": "We create digital solutions designed for organizations that want to grow through technology.",
+      "education": {
+        "title": "Education",
+        "description": "Digital systems that help schools and educational institutions manage students, staff, and academics efficiently."
+      },
+      "healthcare": {
+        "title": "Healthcare",
+        "description": "Solutions that help hospitals and clinics organize patient records, appointments, and medical operations."
+      },
+      "business": {
+        "title": "Business & Commerce",
+        "description": "E-commerce platforms and business tools that help organizations grow and reach more customers."
+      }
+    },
+    "school": {
+      "title": "School Management System",
+      "description": "A complete digital platform...",
+      "features": [ "..." ],
+      "benefits": [
+        "Eliminate manual paperwork",
+        "Streamline school administration",
+        "Instant communication with parents",
+        "Secure and track all fee collections effortlessly"
+      ]
+    },
+    "hospital": {
+      "title": "Hospital Management System",
+      "description": "A healthcare management solution...",
+      "features": [ "..." ],
+      "benefits": [
+        "Improve healthcare workflow",
+        "Organize patient information",
+        "Reduce administrative workload",
+        "Improve service quality"
+      ]
+    },
+    "ecommerce": {
+      "title": "E-Commerce Platform",
+      "description": "A scalable online commerce solution...",
+      "features": [ "..." ],
+      "benefits": [
+        "Reach more customers",
+        "Sell products online",
+        "Manage business digitally",
+        "Grow through technology"
+      ]
+    },
+    "SchoolPage": {
+      "heroBadge": "The Ultimate School Management System",
+      "title": "Manage Your Entire School in One Place",
+      "subtitle": "From automated report cards to Telebirr payments, BORUF SMS gives you complete control over your school's academics, finances, and communication.",
+      "bookDemo": "Book a Free Demo",
+      "loginBtn": "Login to Portal",
+      
+      "problemTitle": "Is Your School Drowning in Paperwork?",
+      "problem1": "Spending weeks creating report cards manually?",
+      "problem2": "Losing track of unpaid fees and invoices?",
+      "problem3": "Struggling to communicate with parents quickly?",
+      "solutionText": "BORUF SMS eliminates the chaos. We automate the heavy lifting so your staff can focus on education.",
+  
+      "rolesTitle": "One System. Every Role. Zero Confusion.",
+      "rolesSubtitle": "Role-based access ensures everyone sees exactly what they need, from the Director to the Parents.",
+      
+      "roles": {
+        "admin": "Administrator",
+        "adminDesc": "Complete control over school branches, staff, academics, and system settings.",
+        "adminFeatures": [
+          "Manage multiple school branches from one dashboard",
+          "Automated student promotions to the next grade",
+          "Configure grading periods, classes, and sections",
+          "Full access to audit logs and user permissions"
+        ],
+        "principal": "Principal",
+        "principalDesc": "Oversee school performance and academic health with supervisory access.",
+        "principalFeatures": [
+          "Monitor overall school academic performance",
+          "View teacher attendance and grading activity",
+          "Review financial summaries and outstanding fees",
+          "Supervise daily operations without changing system settings"
+        ],
+        "teacher": "Teacher",
+        "teacherDesc": "Tools for classroom management, grading, and daily tasks.",
+        "teacherFeatures": [
+          "Fast digital attendance marking",
+          "Record marks directly into the gradebook",
+          "View personal teaching timetable",
+          "Manage absence requests from students"
+        ],
+        "accountant": "Accountant",
+        "accountantDesc": "A powerful financial engine to track every Birr.",
+        "accountantFeatures": [
+          "Live dashboard: Collected Today, This Month, and Overdue",
+          "Generate and print payment receipts instantly",
+          "Track unpaid invoices and outstanding balances",
+          "Manage school fee structures securely"
+        ],
+        "parent": "Parents & Students",
+        "parentDesc": "Transparency for families, keeping them connected to the school.",
+        "parentFeatures": [
+          "Instant access to grades and downloadable report cards",
+          "Check daily attendance history",
+          "Submit absence reports online",
+          "Download Telebirr/CBE online payment receipts"
+        ]
+      },
+  
+      "wowTitle": "Powerful Automation & Ready-to-Use Features",
+      "wow1Title": "Smart Report Cards",
+      "wow1Desc": "Generate report cards instantly with student ranks, subject averages, and attendance history—no manual calculations.",
+      "wow2Title": "Online Examinations",
+      "wow2Desc": "Conduct exams digitally. The system grades automatically and records results seamlessly.",
+      "wow3Title": "Telebirr & CBE Payments",
+      "wow3Desc": "Fully integrated. Parents can pay school fees directly from their phones, and accountants see it instantly.",
+      "wow4Title": "E-Book Library",
+      "wow4Desc": "Give students access to digital learning materials and textbooks directly through their portal.",
+  
+      "ctaTitle": "Ready to modernize your school?",
+      "ctaSubtitle": "Join the schools building tomorrow on today's foundation. Get a personalized demo today.",
+      "chatTelegram": "Chat on Telegram"
+    }
+  }

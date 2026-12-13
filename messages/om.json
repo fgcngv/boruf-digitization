@@ -1,0 +1,272 @@
+
+
+{
+    "Navbar": {
+      "home": "Fuula Duraa",
+      "about": "Waa'ee Keenya",
+      "products": "Oomishaalee",
+      "contact": "Nu Qunnamaa",
+      "requestDemo": "Agarsiisa Gaafadhu"
+    },
+    "Hero": {
+      "badge": "Sirna Bulchiinsa Mana Barumsaa Guutuu",
+      "titleLine1": "Mana Barumsaa Keessan",
+      "titleLine2": "Karaa Dijitaalaatiin Salphaatti Bulchaa",
+      "description": "BORUF SMS bulchitoota, barsiisota fi maatii walitti fida; argama, qormaata onlaayinii, galmee fi kaffaltii Telebirr/CBE karaa tokkootiin raawwata.",
+      "ctaDemo": "Agarsiisa Gaafadhu",
+      "ctaFeatures": "Amaloota Ilaali"
+    },
+    "SchoolPage": {
+      "title": "Sirna Bulchiinsa Mana Barumsaa BORUF",
+      "subtitle": "Faayilii waraqaa fi spreedshiitii fayyadamuu dhiisaa. BORUF SMS mana barumsaa Itoophiyaaf adda ta'eetiif kan ijaarame yoo ta'u, barattoota, hojjettoota, barnoota fi faayinaansii iddoo tokkotti amansiisaatiin bulchuuf gargaara.",
+      "bookDemo": "Agarsiisa Bilisaa Qabadhu",
+      "rolesTitle": "Daashboordii Hundaaf",
+      "rolesSubtitle": "Mirkaneessa gahee irratti hundaa'e namni tokko tokko wanti isa barbaachisu qofa akka arku mirkaneessa.",
+      "roles": {
+        "admin": "Bulchaa",
+        "adminDesc": "Barattoota, hojjettoota, sagantaa yeroo, bara barnootaa fi qindaa'ina sirnaa irratti to'annoo guutuu.",
+        "principal": "Muudamaa",
+        "principalDesc": "Raawwii mana barumsaa hordofuu, gabaasa gamaaggamuu fi hojii guyyaa guyyaa to'achuu.",
+        "teacher": "Barsiisaa",
+        "teacherDesc": "Argama fudhachuu, madaallii galmeessuu, qormaata onlaayinii bulchuu fi kaardii gabaasaa uumuu.",
+        "accountant": "Herregaa",
+        "accountantDesc": "Nagahee bulchuu, hafeen kaffaltii hordofuu, nagahee maxxansuu fi kaffaltii dijitaalaa hordofuu.",
+        "parent": "Maatii fi Barattoota",
+        "parentDesc": "Qabxii ilaaluu, argama mirkaneessuu, kaardii gabaasaa buufachuu fi guyyaa hafuu gaafachuu.",
+        "secretaryText": "Profaayilii Barreessaa ilaaluu barbaadduu?",
+        "contactUs": "Nu Qunnamaa"
+      },
+      "featuresTitle": "Amaloota Cimaa, Fayyadamuuf Salphaa",
+      "features": {
+        "f1": "Profaayilii Barattootaa fi Barsiisota Guutuu",
+        "f2": "Madaallii Ofumaan fi Kaardii Gabaasaa",
+        "f3": "Mooduulii Qormaata Onlaayinii",
+        "f4": "Kaffaltii Onlaayinii Telebirr fi CBE",
+        "f5": "Beeksisa SMS fi Imeelii Maatiif",
+        "f6": "Bulchiinsa Sagantaa Yeroo fi Argamaa",
+        "f7": "Deeggarsa Mana Barumsaa Dama Damaa"
+      },
+      "ctaTitle": "Mana barumsaa keessan ammayeessuuf qophii dhaa?",
+      "ctaSubtitle": "Mana barumsaa boruu har'a irratti ijaaranitti makamaa. Har'a agarsiisa dhuunfaa argadhaa.",
+      "chatTelegram": "Telegram irratti haasa'aa"
+    },
+
+    "ContactPage": {
+      "title": "BORUF DIGITIZATION Qunnamaa",
+      "subtitle": "Teknoolojiin dhaabbata keessan akkamitti jijjiiruu akka danda'u haa mari'annu.",
+      "contactInfo": "Odeeffannoo Qunnamtii"
+    },
+    "ContactForm": {
+      "name": "Maqaa Keessan",
+      "email": "Teessoo Imeelii",
+      "organization": "Maqaa Dhaabbataa",
+      "message": "Waa'ee pirojektiin keessanii nuuf himaa",
+      "submit": "Ergaa Ergi",
+      "sending": "Ergamaa jira...",
+      "success": "Ergaan milkaayinaan ergameera!",
+      "successDesc": "Gareen BORUF dhiyootti isin qunnama.",
+      "error": "Ergaan hin ergamne",
+      "errorDesc": "Maaloo ammas yaalaa yookaan intarneetii keessan mirkaneessaa."
+    },
+    "Navbar": {
+      "home": "Fuula Duraa",
+      "about": "Waa'ee Keenya",
+      "products": "Oomishaalee",
+      "careers": "Carraa Hojii",
+      "contact": "Nu Qunnamaa",
+      "requestDemo": "Agarsiisa Gaafadhu"
+    },
+    "Footer": {
+      "description": "Furmaata jijjiirama dijitaalaa dhaabbataaf oomishaalee sofutweerii, AI fi teknoolojii haaraa fayyadamuun.",
+      "company": "Dhaabbata",
+      "aboutUs": "Waa'ee Keenya",
+      "careers": "Carraa Hojii",
+      "contact": "Nu Qunnamaa",
+      "rights": "Mirgi seeraan eegameera."
+    },
+    "Products": {
+      "title": "Oomishaalee Dijitaalaa Keenya",
+      "subtitle": "Furmaata sofutweerii qophii ta'e kan dhaabbata jijjiiruuf qophaa'e.",
+      "learnMore": "Dabalata Baradhu",
+      "school": {
+        "title": "Sirna Bulchiinsa Mana Barumsaa",
+        "description": "Waltajjii dijitaalaa guutuu kan mana barumsaa barattoota, barsiisota, qormaata, argama, kaffaltii fi quunnamtii bulchuuf gargaaru.",
+        "features": [
+          "Bulchiinsa Barattootaa fi Hojjettootaa",
+          "Hordoffii Argamaa fi Sagantaa Yeroo",
+          "Qormaata Onlaayinii",
+          "Bulchiinsa Kaffaltii fi Nagahee"
+        ]
+      },
+      "hospital": {
+        "title": "Sirna Bulchiinsa Hospitaalaa",
+        "description": "Furmaata bulchiinsa fayyaa kan hospitaalonni galmee dhukkubsataa, beellama, kaffaltii fi hojii yaalaa akka qindeessan gargaaru.",
+        "features": [
+          "Galmee Dhukkubsataa",
+          "Bulchiinsa Beellamaa",
+          "Bulchiinsa Doktoraa",
+          "Laaboraatoorii"
+        ]
+      },
+      "ecommerce": {
+        "title": "Waltajjii E-Commerce",
+        "description": "Furmaata daldala onlaayinii kan daldaltoonni oomishaalee isaanii dijitaalaan akka gurguran gargaaru.",
+        "features": [
+          "Bulchiinsa Oomishaalee",
+          "Ajaja Onlaayinii",
+          "Bulchiinsa Maamiltootaa",
+          "Daashboordii Daldalaa"
+        ]
+      }
+    },
+    "WhyBoruf": {
+      "title": "Maaliif BORUF DIGITIZATION Filattu?",
+      "subtitle": "Teknoolojii ammayyaa hubannoo naannoo wajjin walitti fiduun furmaata dijitaalaa dhiibbaa dhugaa uumu uumuu.",
+      "local": {
+        "title": "Hubannoo Naannoo",
+        "description": "Dhaabbilee Itoophiyaa hubachuun fedhii hojii naannoo wajjin wal simu furmaata uumuu."
+      },
+      "affordable": {
+        "title": "Teknoolojii Madaallii Gaarii",
+        "description": "Dhaabbilee hammaguddaa adda addaatiif furmaata dijitaalaa cimaa dhaqqabamaa ta'e dhiyeessuu."
+      },
+      "custom": {
+        "title": "Furmaata Addaa",
+        "description": "Sofutweeriin keenya akkaataa hojii fi barbaachisummaa dhaabbata keessanii irratti hundaa'ee jijjiiramuu danda'a."
+      },
+      "support": {
+        "title": "Deeggarsa Itti Fufiinsa Qabu",
+        "description": "Dhaabbileen teknoolojii milkaayinaan akka fudhatan ijaaruu, leenjii fi deeggarsa teekniikii karaa gargaarru."
+      }
+    },
+    "FounderStory": {
+      "badge": "Seenaa Keenya",
+      "title": "Fuuldura Dijitaalaa Itoophiyaa Ijaaruu",
+      "description": "BORUF DIGITIZATION dhaabbileen furmaata sofutweerii haarawa, AI fi teknoolojii haaraa fayyadamuun akka jijjiiraman gargaaruuf mul'ataan hundeeffame.",
+      "role": "Hundeessaa | CEO | CTO",
+      "visionTitle": "Mul'ata Keenya",
+      "visionDesc": "Furmaata dijitaalaa haarawa uumuun daldala, dhaabbilee fi hawaasa jijjiiru karaa dhaabbilee teknoolojii Afriikaa hunda caalaa amanamoo ta'uu."
+    },
+    "Industries": {
+      "title": "Indastiriiwwan Nu Tajaajilnu",
+      "subtitle": "Dhaabbilee teknoolojiidhaan guddachuu barbaadaniif furmaata dijitaalaa qopheessine uumuu.",
+      "education": {
+        "title": "Barnoota",
+        "description": "Mana barumsaa fi dhaabbilee barnootaa barattoota, hojjettoota fi barnoota bu'a qabeessa ta'een akka bulchan gargaaru sirna dijitaalaa."
+      },
+      "healthcare": {
+        "title": "Fayyaa",
+        "description": "Hospitaalonni fi kilinikoonni galmee dhukkubsataa, beellama fi hojii yaalaa akka qindeessan gargaaru furmaata."
+      },
+      "business": {
+        "title": "Daldala fi Hojii",
+        "description": "Dhaabbileen akka guddatan fi maamiltoota dabalataa argatan gargaaru waltajjii e-commerce fi meeshaalee daldalaa."
+      }
+    },
+    "school": {
+      "title": "School Management System",
+      "description": "A complete digital platform...",
+      "features": [ "..." ],
+      "benefits": [
+        "Eliminate manual paperwork",
+        "Streamline school administration",
+        "Instant communication with parents",
+        "Secure and track all fee collections effortlessly"
+      ]
+    },
+    "hospital": {
+      "title": "Hospital Management System",
+      "description": "A healthcare management solution...",
+      "features": [ "..." ],
+      "benefits": [
+        "Improve healthcare workflow",
+        "Organize patient information",
+        "Reduce administrative workload",
+        "Improve service quality"
+      ]
+    },
+    "ecommerce": {
+      "title": "E-Commerce Platform",
+      "description": "A scalable online commerce solution...",
+      "features": [ "..." ],
+      "benefits": [
+        "Reach more customers",
+        "Sell products online",
+        "Manage business digitally",
+        "Grow through technology"
+      ]
+    },
+    "SchoolPage": {
+    "heroBadge": "Sirna Bulchiinsa Mana Barumsaa Guutuu fi Amayyaa",
+    "title": "Mana Barumsaa Guutuu Keessan Bakka Tokkotti Bulchaa",
+    "subtitle": "Kaardii bu'aa barattootaa ofumaan qophaa'u irraa kaasee hanga kaffaltii Telebirr-tti, BORUF SMS hojii barnootaa, maallaqaa fi qunnamtii mana barumsaa keessanii guutummaatti akka to'attan isin dandeessisa.",
+    "bookDemo": "Agarsiisa Bilisaa Beellamaa",
+    "loginBtn": "Gara Poortaaliitti Seenaa",
+    
+    "problemTitle": "Manni Barumsaa Keessan Hojii Waraqaa Hedduun Rakkachaa Jiraa?",
+    "problem1": "Kaardii bu'aa barattootaa harkaan qopheessuuf torbanoota dabarsituu?",
+    "problem2": "Kaffaltiiwwan hin kaffalamne fi nagahee kaffaltii hordofuun isin rakkisaa?",
+    "problem3": "Warra barattootaa waliin saffisaan qunnamuun isin rakkisaa?",
+    "solutionText": "BORUF SMS jeequmsa kana balleessa. Hojiiwwan ulfaatoo ofumaan raawwachuun hojjettoonni keessan xiyyeeffannoo isaanii barnoota irratti akka godhatan ni taasifna.",
+
+    "rolesTitle": "Sirna Tokko. Gahee Hundaaf. Burjaajii Malee.",
+    "rolesSubtitle": "Hayyamni fayyadama gahee irratti hundaa'e, Daayirektara irraa hanga Warra Barattootaatti, namni hundi wanta isa barbaachisu qofa akka argu mirkaneessa.",
+    
+    "roles": {
+      "admin": "Bulchaa",
+      "adminDesc": "Damee mana barumsaa, hojjettoota, hojiiwwan barnootaa fi qindaa'ina sirnaa irratti to'annoo guutuu.",
+      "adminFeatures": [
+        "Daashboordii tokko irraa dameewwan mana barumsaa hedduu bulchuu",
+        "Barattoota gara kutaa barnootaa itti aanutti ofumaan ceesisuu",
+        "Yeroo madaallii, dareewwanii fi gareewwan qindeessuu",
+        "Galmeewwan odiitii fi hayyama fayyadamtootaa guutummaatti argachuu"
+      ],
+      "principal": "Daarektara Mana Barumsaa",
+      "principalDesc": "Hayyama hordoffiitiin raawwii mana barumsaa fi haala barnootaa waliigalaa to'achuu.",
+      "principalFeatures": [
+        "Raawwii barnootaa waliigalaa mana barumsaa hordofuu",
+        "Argama barsiisotaa fi hojii madaallii isaanii ilaaluu",
+        "Gabaasa maallaqaa fi kaffaltiiwwan hafan gamaaggamuu",
+        "Qindaa'ina sirnaa osoo hin jijjiirin hojii guyyaa guyyaa to'achuu"
+      ],
+      "teacher": "Barsiisaa",
+      "teacherDesc": "Meeshaalee bulchiinsa daree, madaallii fi hojiiwwan guyyaa guyyaatiif gargaaran.",
+      "teacherFeatures": [
+        "Argama barattootaa dijitaalaan saffisaan galmeessuu",
+        "Qabxiiwwan kallattiin galmee qabxii keessatti galchuu",
+        "Sagantaa barsiisuu dhuunfaa ilaaluu",
+        "Gaaffiiwwan barattootaa hayyama dhabuu bulchuu"
+      ],
+      "accountant": "Herregaa",
+      "accountantDesc": "Sirna maallaqaa cimaa Birrii hunda hordofuuf gargaaru.",
+      "accountantFeatures": [
+        "Daashboordii yeroo qabatamaa: Har'a kan walitti qabame, Ji'a Kana kan walitti qabame fi Kaffaltii yeroo isaa darbe",
+        "Nagahee kaffaltii battalumatti qopheessuu fi maxxansuu",
+        "Nagahee kaffaltii hin kaffalamne fi haftee kaffaltii hordofuu",
+        "Caaseffama kaffaltii mana barumsaa nageenyaan bulchuu"
+      ],
+      "parent": "Warra Barattootaa fi Barattoota",
+      "parentDesc": "Maatiin odeeffannoo ifa ta'e argachuun mana barumsaa waliin walitti dhufeenya akka qabaatan gochuu.",
+      "parentFeatures": [
+        "Bu'aa barnootaa fi kaardii bu'aa buufachuun danda'amu battalumatti argachuu",
+        "Seenaa argama guyyaa guyyaa ilaalu",
+        "Gabaasa hafuu barattootaa toora interneetii irratti galchuu",
+        "Nagahee kaffaltii Telebirr/CBE toora interneetii irraa buufachuu"
+      ]
+    },
+
+    "wowTitle": "Ofumaan Hojjechuu Cimaa fi Amaloota Battalumatti Itti Fayyadamuu Dandeessan",
+    "wow1Title": "Kaardii Bu'aa Barattootaa Ogeessa",
+    "wow1Desc": "Sadarkaa barattootaa, giddugaleessa qabxii barnootaa fi seenaa argamaa of keessaa qabu battalumatti qopheessaa; shallaggii harkaa hin barbaachisu.",
+    "wow2Title": "Qormaata Toora Interneetii",
+    "wow2Desc": "Qormaata dijitaalaan gaggeessaa. Sirni kun ofumaan qabxii kenna, bu'aawwanis sirnaan galmeessa.",
+    "wow3Title": "Kaffaltii Telebirr fi CBE",
+    "wow3Desc": "Guutummaatti walitti hidhameera. Warri barattootaa kaffaltii mana barumsaa kallattiin bilbila isaanii irraa kaffaluu danda'u; herregtoonnis battalumatti ni argu.",
+    "wow4Title": "Mana Kitaabaa E-Book",
+    "wow4Desc": "Barattoonni meeshaalee barnootaa dijitaalaa fi kitaabota barnootaa kallattiin poortaala isaanii irraa akka argatan taasisaa.",
+
+    "ctaTitle": "Mana barumsaa keessan ammayyeessuuf qophiidhaa?",
+    "ctaSubtitle": "Manneen barnootaa bu'uura har'aa irratti egeree ijaaraa jiranitti makamaa. Har'a agarsiisa fedhii keessaniif qophaa'e argadhaa.",
+    "chatTelegram": "Telegram irratti Nu Waliin Haasa'aa"
+  }
+  }
