@@ -9,10 +9,10 @@
       "requestDemo": "Agarsiisa Gaafadhu"
     },
     "Hero": {
-      "badge": "Sirna Bulchiinsa Mana Barumsaa Guutuu",
-      "titleLine1": "Mana Barumsaa Keessan",
-      "titleLine2": "Karaa Dijitaalaatiin Salphaatti Bulchaa",
-      "description": "BORUF SMS bulchitoota, barsiisota fi maatii walitti fida; argama, qormaata onlaayinii, galmee fi kaffaltii Telebirr/CBE karaa tokkootiin raawwata.",
+      "badge": "Koottaa Dhaabbata Keessan Furmaata Diigitaalatiin Haa Ammayyeessinu!",
+      "titleLine1": "Bu'uura Keenya Har'aa Irratti ",
+      "titleLine2": "Egeree Keenya Haa Ijaarru!",
+      "description": "BORUF Diijitaayizeeshin I.G.I.M Dhaabbata teeknooloojii Itiyoophiyaa keessatti hundaa'e ta'ee, furmaatawwan diijitaalaa fi tajaajila odeeffannoowwan teeknooloojii dhaabbileewwan kanneen akka dhaabbilee mootummaa fi miti mootummaa, dhaabbilee barnootaa, dhaabbilee fayyaa, dhaabbilee daldalaa, fi dhaabbilee taajaajila hawaasaa tiif dhiyeessuf kan hundaa'edha.",
       "ctaDemo": "Agarsiisa Gaafadhu",
       "ctaFeatures": "Amaloota Ilaali"
     },
@@ -141,15 +141,15 @@
     },
     "FounderStory": {
       "badge": "Seenaa Keenya",
-      "title": "Fuuldura Dijitaalaa Itoophiyaa Ijaaruu",
+      "title": "Egeree Itiyoophiyaa Diigitaalomte Ijaaruu",
       "description": "BORUF DIGITIZATION dhaabbileen furmaata sofutweerii haarawa, AI fi teknoolojii haaraa fayyadamuun akka jijjiiraman gargaaruuf mul'ataan hundeeffame.",
       "role": "Hundeessaa | CEO | CTO",
       "visionTitle": "Mul'ata Keenya",
       "visionDesc": "Furmaata dijitaalaa haarawa uumuun daldala, dhaabbilee fi hawaasa jijjiiru karaa dhaabbilee teknoolojii Afriikaa hunda caalaa amanamoo ta'uu."
     },
     "Industries": {
-      "title": "Indastiriiwwan Nu Tajaajilnu",
-      "subtitle": "Dhaabbilee teknoolojiidhaan guddachuu barbaadaniif furmaata dijitaalaa qopheessine uumuu.",
+      "title": "Indastiriiwwan Nuti Tajaajillu",
+      "subtitle": "Dhaabbilee teknoolojiidhaan guddachuu barbaadaniif furmaata dijitaalaa ni qopheessina.",
       "education": {
         "title": "Barnoota",
         "description": "Mana barumsaa fi dhaabbilee barnootaa barattoota, hojjettoota fi barnoota bu'a qabeessa ta'een akka bulchan gargaaru sirna dijitaalaa."
